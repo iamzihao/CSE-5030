@@ -1,3 +1,7 @@
+# 2026-05-15
+
+- 将 `/home/lzh/CSE5030/lab9/report.md` 重新转换为同目录 `report.pdf`，覆盖旧文件，并用 `ls -l`、`md5sum`、`pdfinfo` 确认输出已更新。
+
 # 2026-05-09
 
 - 调整 `markdown-to-pdf` skill 默认样式：缩小 PDF 页边距和整体缩放，压缩正文、表格、代码块字号，并启用长表格/长代码自动换行以避免内容溢出裁切。

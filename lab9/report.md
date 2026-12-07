@@ -241,3 +241,5 @@ output [WIDTH-1:0] sum,
 8. MCP intro: https://modelcontextprotocol.io/docs/getting-started/intro
 9. MCP specification: https://modelcontextprotocol.io/specification/2025-03-26
 10. OpenCode config: https://opencode.ai/docs/config/
+
+> 这次作业未使用AI 跟助教商量后提交
